@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-02 08:56",
- "referencia": "2026-11",
+ "gerado_em": "2026-12-16 06:35",
+ "referencia": "2026-12",
  "uf": "SC",
  "sem_mei": true,
- "total": 801920,
- "bytes_gz": 24013245,
- "bytes_texto": 84913362,
+ "total": 807364,
+ "bytes_gz": 24179028,
+ "bytes_texto": 85535259,
  "versao": 2,
  "formato": "CNPJ|RAZAO|FANTASIA|MUNICIPIO|M/F|CNAE|CNAES_SECUNDARIOS|SIMPLES"
 }
